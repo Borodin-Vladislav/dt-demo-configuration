@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b59a6f66-39b6-4676-91ff-9d3508e5ce01">
+  <producedTypes>
+    <managerType typeId="1ca28eca-45f3-473a-8772-0835cec7038a" valueTypeId="e7ad98b4-8a63-4e73-80af-ff0b62c5148b"/>
+    <valueManagerType typeId="1fbe5c10-a39c-4e85-86cd-abc7f2428b7c" valueTypeId="85955da1-a4e4-47cd-b02f-3ccb9e4016f8"/>
+    <valueKeyType typeId="ec4b1a2a-9269-48bb-bdf1-958448b52409" valueTypeId="1fb3c0f7-0ff5-4a96-8967-98ba11455c56"/>
+  </producedTypes>
+  <name>Константа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Константа</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
